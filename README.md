@@ -6,6 +6,7 @@
 
 **Stage:** active prototype / MIRA FIRST core reliability validation  
 **Production-ready:** no  
+**Status:** [2026-12-03](docs/CURRENT_STATUS.md) — prototype only; local voice path not verified  
 **Canonical implementation:** private  
 **Public purpose:** understand the product, explore the evidence and see what still needs to be proven.
 
